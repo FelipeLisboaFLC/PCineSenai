@@ -19,7 +19,7 @@ header{
 
 ul{
     display:flex ;
-    gap: 20px;
+    gap: 35px;
     list-style: none;
 }
 
@@ -66,3 +66,4 @@ main{
     width: 1200px;
     border-bottom: 3px solid var(--color-secondary-crimson);
 }
+
