@@ -67,3 +67,79 @@ main{
     border-bottom: 3px solid var(--color-secondary-crimson);
 }
 
+/* Seção principal e cor de fundo */
+.destaques {
+    background-color: var(--color-primary-dark);
+    color: var(--color-neutral-light);
+    padding: 60px 20px;
+}
+
+/* Título centralizado com destaque em vermelho */
+.destaques h2 {
+    text-align: center;
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    color: var(--color-neutral-light);
+}
+
+.destaques .text-destaque {
+    color: var(--color-primary-red);
+}
+
+/* Alinhamento da div com os 4 filmes (2 colunas x 2 linhas) */
+.Filmes-destaques {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 45px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Alinhamento da imagem com sua descrição */
+.Filme-destaque {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.Filme-destaque img {
+    width: 155px;
+    height: 230px;
+    object-fit: cover;
+    border: 1px solid var(--color-neutral-grey);
+    background-color: var(--color-neutral-black);
+    flex-shrink: 0;
+}
+
+/* Formatação do título e descrição de cada filme */
+.descricao {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.descricao h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1;
+    margin-bottom: 12px;
+    color: var(--color-neutral-light);
+}
+
+.descricao p {
+    font-family: var(--font-title);
+    font-size: var(--font-size-caption);
+    line-height: 1.35;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-neutral-light);
+    opacity: 0.85;
+    max-width: 260px;
+}
