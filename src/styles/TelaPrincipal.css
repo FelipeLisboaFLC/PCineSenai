@@ -1,6 +1,10 @@
 
 @import url(./global.css);
 
+html {
+  scroll-behavior: smooth;
+}
+
 main {
     background-color: var(--color-primary-dark);
     display: flex;
