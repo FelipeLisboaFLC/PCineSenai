@@ -2,7 +2,7 @@ header{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: var(--color-primary-dark);
+    background-color: var(--color-neutral-black);
     padding: 15px 0px;
     border-bottom: 5px solid var( --color-primary-red);
 }
@@ -61,7 +61,7 @@ footer{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: var(--color-primary-dark);
+    background-color: var(--color-neutral-black);
     border-top: 2px solid var(--color-primary-red);
     padding: 50px 0;
 }

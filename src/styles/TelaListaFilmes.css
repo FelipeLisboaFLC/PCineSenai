@@ -21,7 +21,7 @@
     left: 0;
     color: var(--color-neutral-light);
     text-decoration: none;
-    font-size: 26px;
+    font-size: var(--font-size-caption);
     transition: color 0.2s;
 }
 
@@ -29,9 +29,9 @@
     color: var(--color-primary-red);
 }
 
-.topo-lista h2 {
+.topo-lista h1 {
     font-family: var(--font-title);
-    font-size: var(--font-size-h2);
+    font-size: var(--font-size-h1);
     font-weight: 400;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -76,9 +76,9 @@
     text-align: center;
 }
 
-.info-filme h3 {
+.info-filme h2 {
     font-family: var(--font-title);
-    font-size: var(--font-size-h4);
+    font-size: var(--font-size-h2);
     font-weight: 400;
     letter-spacing: 1.5px;
     line-height: 1.05;
@@ -90,7 +90,7 @@
 
 .info-filme p {
     font-family: var(--font-body);
-    font-size: 13px;
+    font-size: var(--font-body);
     line-height: 1.5;
     text-align: left;
     color: var(--color-neutral-light);
@@ -109,7 +109,7 @@
 
 .botoes-acao button {
     font-family: var(--font-body);
-    font-size: 14px;
+    font-size: var(--font-body);
     font-weight: 600;
     padding: 8px 34px;
     border-radius: 20px;
